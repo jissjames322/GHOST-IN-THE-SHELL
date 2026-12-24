@@ -1,5 +1,5 @@
-# GHOST IN THE SHELL
 
+![[Project 27 [9736322].png]]
 A practical Red Team vs Blue Team cybersecurity lab using Proxmox, Windows Server Active Directory, a Windows client, Kali Linux, and a planned Wazuh SOC.
 
 **Status:** Active development. Active Directory, the domain client, Windows auditing, and the first PowerShell Kerberos-failure detector are operational. Wazuh and controlled red-team exercises are planned.
@@ -42,7 +42,7 @@ A practical Red Team vs Blue Team cybersecurity lab using Proxmox, Windows Serve
 - [Phase 9 — Final assessment](09-final-assessment-and-documentation/README.md)
 
 ## Safety
-Testing is restricted to systems owned by this project or explicitly authorized for testing. Do not scan or test campus, employer, public, or third-party systems. The VLAN design is documented, but firewall rules and end-to-end isolation have not yet been independently validated.
+Testing is restricted to systems owned by this project or explicitly authorized for testing. Do not scan or test, public, or third-party systems. The VLAN design is documented, but firewall rules and end-to-end isolation have not yet been independently validated.
 
 Never commit passwords, DSRM credentials, API tokens, private keys, password hashes, credential exports, browser cookies, or unredacted sensitive logs. Review screenshots for secrets, public IPs, personal data, and unrelated infrastructure.
 

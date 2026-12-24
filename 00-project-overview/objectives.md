@@ -20,8 +20,7 @@ GHOST IN THE SHELL is a hands-on lab for enterprise identity security, endpoint 
 - Future SOC-JISS and a controlled Kali connection after isolation is validated.
 
 ## Out of scope
-- College, employer, home, public, or third-party production systems.
-- Campus infrastructure and unrelated Proxmox guests.
+
 - Destructive testing or exploitation outside approved lab scenarios.
 
 ## Assessment principles

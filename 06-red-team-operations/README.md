@@ -10,6 +10,6 @@
 - Avoid destructive actions and production network exposure.
 
 ## Network prerequisite
-Do not bridge Kali directly to a campus or production network. Before connecting Kali, inspect pfSense VM 104 interface assignments, VLAN handling, routing, NAT, and firewall rules. Confirm that only intended lab destinations are reachable.
+Do not bridge Kali directly to production network. Before connecting Kali, inspect pfSense VM 104 interface assignments, VLAN handling, routing, NAT, and firewall rules. Confirm that only intended lab destinations are reachable.
 
 Add each attack scenario only after its scope, prerequisites, expected telemetry, and cleanup steps are documented.

@@ -14,7 +14,7 @@
 - Approximately 240 GB primary storage and 1 TB HDD storage.
 
 ## Host-side red-team system
-Kali Linux runs on the Windows host using Oracle VirtualBox. Its final network attachment and route into the lab have not been configured or validated. Do not bridge it directly to a production or campus network.
+Kali Linux runs on the Windows host using Oracle VirtualBox. Its final network attachment and route into the lab have not been configured or validated. Do not bridge it directly to a production network.
 
 ## Resource note
 The host has limited memory. Record actual VM allocations and avoid assuming all VMs can run simultaneously.

@@ -24,4 +24,4 @@
 VMs 102 and 103 were attached to ov1 with VLAN tag 10. IP connectivity and DNS resolution were verified in Phase 2.
 
 ## To add
-Redacted Proxmox screenshots and exact CPU, RAM, disk, firmware, machine, and storage settings for each VM.
+  screenshots and exact CPU, RAM, disk, firmware, machine, and storage settings for each VM.
