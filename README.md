@@ -1,5 +1,5 @@
 
-![[gits.png]]
+![Project Logo](gits.png)
 A practical Red Team vs Blue Team cybersecurity lab using Proxmox, Windows Server Active Directory, a Windows client, Kali Linux, and a planned Wazuh SOC.
 
 **Status:** Active development. Active Directory, the domain client, Windows auditing, and the first PowerShell Kerberos-failure detector are operational. Wazuh and controlled red-team exercises are planned.
